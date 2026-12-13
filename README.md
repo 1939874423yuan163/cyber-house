@@ -1,5 +1,7 @@
 # 赛博房子：一个大脑，三个房间
 
+[English](README.en.md) · [实现笔记](docs/implementation.md) · [MIT License](LICENSE)
+
 > 一套面向长期陪伴的 AI 伴侣架构草稿。  
 > 核心不是“把聊天机器人接到更多平台”，而是让同一个她住在同一个家里，通过不同房间和你相处。
 
